@@ -1,4 +1,3 @@
-import React from 'react'
 import './logotip.css'
 import icons from '../../../../utils/iconExport'
 

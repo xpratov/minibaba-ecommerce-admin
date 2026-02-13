@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import './sidebar.css'
 import { Link } from 'react-router-dom'
 import Logotip from './ui/Logotip/Logotip'
