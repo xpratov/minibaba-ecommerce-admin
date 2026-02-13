@@ -1,0 +1,25 @@
+.logotip {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.logotip__logo {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  background-color: var(--primary);
+}
+.logotip__heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark);
+}
+.logotip__info {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--gray);
+}
+

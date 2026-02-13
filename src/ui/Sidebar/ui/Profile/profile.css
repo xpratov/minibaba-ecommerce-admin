@@ -1,0 +1,20 @@
+.profile {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+}
+.profile__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 100px;
+}
+.profile__fullname {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--dark);
+}
+.profile__status {
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--gray);
+}
